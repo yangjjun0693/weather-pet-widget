@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Weather Pet
+Comment=Retro pixel-art desktop pet that reacts to real-time weather
+Exec=weather-pet-launcher
+Icon=weather-clear-symbolic
+Terminal=false
+Categories=Utility;System;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true

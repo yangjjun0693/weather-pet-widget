@@ -1,0 +1,15 @@
+[Unit]
+Description=Weather Pet - Desktop Weather Widget
+After=graphical-session.target network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/user/weather-pet-widget/weather_pet.py
+Restart=on-failure
+RestartSec=10
+Environment=DISPLAY=:0
+Environment=XDG_RUNTIME_DIR=/run/user/%U
+
+[Install]
+WantedBy=graphical-session.target
